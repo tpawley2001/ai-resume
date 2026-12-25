@@ -104,8 +104,8 @@ const RESUME_DATA = {
             title: "Customer Care Specialist / EDI Analyst",
             company: "First Choice Health",
             location: "Remote",
-            date: "February 2025 – Present",
-            description: "Routes and processes incoming EDI claims to ensure accurate data entry and adjudication. Manages correspondence triage and customer inquiries regarding claim status.",
+            date: "February 2025 – October 2026",
+            description: "Routed and processed incoming EDI claims to ensure accurate data entry and adjudication. Managed correspondence triage and customer inquiries regarding claim status.",
             highlights: [
                 "Ensure accurate EDI claims routing and adjudication outcomes",
                 "Manage correspondence triage and resolve customer inquiries on claim status",
@@ -478,7 +478,7 @@ No nursing or coding credentials, and no degree — the technical depth comes fr
 • Kaiser Permanente, 2007–2023: provider support → operations management → claims IT engineering
 • Directed claims, adjustments, third-party liability, and COB departments
 • Delta Dental of California, 2000–2007: dental claims processing and training
-• Currently EDI claims routing and adjudication at First Choice Health
+• Most recently EDI claims routing and adjudication at First Choice Health
 
 **Systems & Compliance:**
 • EDI claims (837/835) routing, adjudication, and correspondence triage
@@ -507,7 +507,7 @@ These are working systems he uses daily, not demos.`,
 
         experience: `Tyson has 23 years of healthcare claims and operations experience:
 
-**Current**: Customer Care Specialist / EDI Analyst at First Choice Health (2025-Present)
+**Most recent**: Customer Care Specialist / EDI Analyst at First Choice Health (2025-2026)
 - Lead analysis of operational processes for EDI claims routing
 - Collaborate cross-functionally with multiple departments
 
