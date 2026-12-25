@@ -101,6 +101,15 @@ const RESUME_DATA = {
     
     experience: [
         {
+            title: "Consultant III, Claims Issue Resolution",
+            company: "Kaiser Permanente",
+            location: "Washington",
+            date: "October 2026 – Present",
+            description: "Consultant on the claims issue resolution team. Returned to Kaiser Permanente after sixteen earlier years there in claims operations and claims IT.",
+            highlights: [],
+            tags: ["Claims", "Issue Resolution", "Healthcare"]
+        },
+        {
             title: "Customer Care Specialist / EDI Analyst",
             company: "First Choice Health",
             location: "Remote",
@@ -478,7 +487,8 @@ No nursing or coding credentials, and no degree — the technical depth comes fr
 • Kaiser Permanente, 2007–2023: provider support → operations management → claims IT engineering
 • Directed claims, adjustments, third-party liability, and COB departments
 • Delta Dental of California, 2000–2007: dental claims processing and training
-• Most recently EDI claims routing and adjudication at First Choice Health
+• Currently a Consultant III on the claims issue resolution team at Kaiser Permanente
+• EDI claims routing and adjudication at First Choice Health
 
 **Systems & Compliance:**
 • EDI claims (837/835) routing, adjudication, and correspondence triage
@@ -507,7 +517,9 @@ These are working systems he uses daily, not demos.`,
 
         experience: `Tyson has 23 years of healthcare claims and operations experience:
 
-**Most recent**: Customer Care Specialist / EDI Analyst at First Choice Health (2025-2026)
+**Current**: Consultant III, Claims Issue Resolution at Kaiser Permanente (October 2026-Present)
+
+**Customer Care Specialist / EDI Analyst** at First Choice Health (2025-2026)
 - Lead analysis of operational processes for EDI claims routing
 - Collaborate cross-functionally with multiple departments
 
