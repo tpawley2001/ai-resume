@@ -105,9 +105,13 @@ const RESUME_DATA = {
             company: "Kaiser Permanente",
             location: "Washington",
             date: "October 2026 – Present",
-            description: "Consultant on the claims issue resolution team. Returned to Kaiser Permanente after sixteen earlier years there in claims operations and claims IT.",
-            highlights: [],
-            tags: ["Claims", "Issue Resolution", "Healthcare"]
+            description: "Maintains the claims rules engine used for automation and resolves claims issues on the issue resolution team. Returned to Kaiser Permanente after sixteen earlier years there in claims operations and claims IT.",
+            highlights: [
+                "Maintain the claims rules engine for automation",
+                "Resolve and manage issues stemming from system or personnel problems",
+                "Propose and implement automation steps for efficiency"
+            ],
+            tags: ["Claims Automation", "Rules Engine", "Issue Resolution", "Healthcare"]
         },
         {
             title: "Customer Care Specialist / EDI Analyst",
@@ -518,6 +522,9 @@ These are working systems he uses daily, not demos.`,
         experience: `Tyson has 23 years of healthcare claims and operations experience:
 
 **Current**: Consultant III, Claims Issue Resolution at Kaiser Permanente (October 2026-Present)
+- Maintains the claims rules engine for automation
+- Resolves issues stemming from system or personnel problems
+- Proposes and implements automation steps for efficiency
 
 **Customer Care Specialist / EDI Analyst** at First Choice Health (2025-2026)
 - Lead analysis of operational processes for EDI claims routing
