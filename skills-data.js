@@ -10,7 +10,7 @@ const RESUME_DATA = {
         email: "tpawley2001@gmail.com",
         phone: "509-263-6457",
         location: "Spokane, WA",
-        linkedin: "https://linkedin.com/in/tysonpawley",
+        linkedin: "https://linkedin.com/in/tyson-pawley-2234a565",
         github: "https://github.com/tpawley2001",
         summary: "Claims and operations professional with 23 years in healthcare — 16 at Kaiser Permanente, progressing from provider support through operations management into claims IT engineering, plus 7 years in dental claims at Delta Dental. Builds the automation he used to request: VBA, SQL, and Python for claims reporting and regulatory compliance at work, and a portfolio of self-hosted tools and AI agent pipelines outside it. Comfortable in ambiguous environments, and direct about what he does and doesn't know."
     },

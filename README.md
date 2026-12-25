@@ -150,7 +150,7 @@ MIT License - feel free to use this template for your own resume!
 ## Contact
 
 - **Email**: tpawley2001@gmail.com
-- **LinkedIn**: [linkedin.com/in/tysonpawley](https://linkedin.com/in/tysonpawley)
+- **LinkedIn**: [linkedin.com/in/tyson-pawley-2234a565](https://linkedin.com/in/tyson-pawley-2234a565)
 - **GitHub**: [github.com/tpawley2001](https://github.com/tpawley2001)
 
 ---
